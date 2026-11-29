@@ -1,6 +1,6 @@
 // src/pages/Home.js
 import React, { useEffect, useRef } from 'react';
-import { RltyLogo, HajLogo, VolundLogo } from '../components/CompanyLogos';
+import { RltyLogo, HajLogo, VolundLogo, BeautifulMindLogo } from '../components/CompanyLogos';
 import '../styles/Home.css';
 
 const logoMask = `url("${process.env.PUBLIC_URL}/ANDREW%20LOGO.png")`;
@@ -227,13 +227,16 @@ function Home() {
                                     <h1 className="home-title">andrew hunter</h1> — <span className="home-subtitle">chasing the frontier</span>
                                 </li>
                                 <li>
-                                    managing partner building out <a href="https://www.rlty.ai/" target="_blank" rel="noopener noreferrer"><RltyLogo />rlty.ai</a>
+                                    building intelligence layer for real estate w/ <a href="https://rlty.vercel.app" target="_blank" rel="noopener noreferrer"><RltyLogo />rlty</a>
                                 </li>
                                 <li>
-                                    founder of design firm at <a href="https://www.volund.design" target="_blank" rel="noopener noreferrer"><VolundLogo />volund.design</a>
+                                    founder of design engineering firm <a href="https://www.volund.design" target="_blank" rel="noopener noreferrer"><VolundLogo />volund.design</a>
                                 </li>
                                 <li>
-                                    practicing my gambling skills at <a href="https://www.haj.trading" target="_blank" rel="noopener noreferrer"><HajLogo />haj</a>
+                                    exploring economics &amp; finance @ <a href="https://www.haj.trading" target="_blank" rel="noopener noreferrer"><HajLogo />haj.trading</a>
+                                </li>
+                                <li>
+                                    redistributing creator payouts at <a href="https://beautifulmind.site" target="_blank" rel="noopener noreferrer"><BeautifulMindLogo />beautifulmind.site</a>
                                 </li>
                             </ul>
                         </div>

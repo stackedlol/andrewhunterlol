@@ -39,3 +39,9 @@ export function VolundLogo() {
         </svg>
     );
 }
+
+export function BeautifulMindLogo() {
+    // Pixel-art favicon from beautifulmind.site, masked over currentColor to match the other marks.
+    const mark = `url("${process.env.PUBLIC_URL}/beautifulmind.svg")`;
+    return <span className="company-logo beautifulmind-logo" style={{ '--beautifulmind-mark': mark }} aria-hidden="true" />;
+}
